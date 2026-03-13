@@ -1,0 +1,35 @@
+  Revised: Sunday, May 18, 2025
+          Revision: 
+
+
+
+
+
+
+
+Bill Of Materials            May 18,2025      14:40:23	Page1
+
+Item	Quantity	Reference	Part
+______________________________________________
+
+1	1	C1	1u
+2	1	C2	1n
+3	4	D1,D2,D3,D4	D1N4148
+4	1	Q1	2SC2983
+5	1	Q2	TIP3055
+6	1	Q3	2SA1241
+7	1	Q4	TIP2955
+8	1	R1	470
+9	1	R2	13
+10	2	R3,R11	10k
+11	1	R4	620
+12	2	R5,R8	2k
+13	2	R6,R9	220
+14	2	R7,R10	27
+15	2	R12,R15	1k
+16	1	R13	5.6k
+17	1	R14	5k
+18	2	R16,R17	4.3k
+19	1	R18	12
+20	3	U1,U2,U6	OPA627/BB
+21	3	U3,U4,U5	LT1028/LT
